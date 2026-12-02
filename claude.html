@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Más allá de Code · Cómo entrenar a tu IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <!-- EDITÁ ACÁ: el menú. Es igual en todas las páginas; la sección y la
+       pestaña actuales llevan aria-current="page". -->
+  <header class="navbar">
+    <nav>
+      <a href="index.html">Slides</a>
+      <a href="instalacion.html">Prepararte</a>
+      <a href="comandos.html" aria-current="page">Guías</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="seguir.html">Para seguir</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+  <nav class="subnav" aria-label="Guías">
+    <a href="comandos.html">Comandos y atajos</a>
+    <a href="git.html">Git(hub)</a>
+    <a href="claude.html" aria-current="page">Más allá de Code</a>
+    <a href="referencias.html">Referencias</a>
+    <a href="glosario.html">Glosario</a>
+    <!-- APAGADO por ahora: <a href="codigo.html">Código</a> -->
+  </nav>
+
+  <main>
+    <h1 class="pagina-titulo">Más allá de Code</h1>
+    <p class="pagina-bajada">La app de Claude trae mucho más que Claude Code. Artifacts, plantillas, Claude Design, proyectos y conectores: qué es cada cosa y cuándo conviene.</p>
+
+    <section class="nota-por-que">
+      <h2>¿Por qué esta guía?</h2>
+      <p>En el taller trabajamos casi todo con Claude Code, porque es lo que te deja construir un proyecto propio. Pero <strong>no todo necesita una carpeta y un agente.</strong> Un documento para compartir, unas slides o una herramienta chiquita salen más rápido en una conversación común.</p>
+      <p>Esta página es el mapa de esas otras cosas, para que la app la aproveches entera.</p>
+    </section>
+
+    <!-- EDITÁ ACÁ: cada .bloque-git es una sección. Misma estructura que
+         git.html: etiqueta, título, intro y después el contenido. -->
+
+    <section class="bloque-git">
+      <span class="etiqueta">Uno</span>
+      <h2>Qué es un artifact</h2>
+      <p class="intro">Lo que Claude arma para que se lo muestres a alguien: un documento, unas slides, un diseño, un dashboard o una herramienta chiquita.</p>
+
+      <p class="parrafo">Se abre <strong>al lado de la conversación</strong>. Lo editás pidiéndole cambios, volvés a él cuando quieras y lo compartís. Claude arma uno cuando lo que te va a dar es largo, se sostiene solo y lo vas a querer reusar o tocar.</p>
+
+      <ul class="lista-git">
+        <li>Arranca privado: lo ves solo vos</li>
+        <li>Vos elegís con quién compartirlo</li>
+        <li>Quedan todos en la pestaña Artifacts</li>
+        <li>Está en todos los planes, también en el gratis</li>
+      </ul>
+
+      <div class="dato">
+        <span class="dato-titulo">Si no te aparecen</span>
+        <p>Los artifacts necesitan que esté prendida la opción de <strong>crear y editar archivos</strong> (en inglés, <em>Create and edit files</em>), en las capacidades de la configuración. Si no ves artifacts, es lo primero que hay que revisar.</p>
+      </div>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Dos</span>
+      <h2>Tres plantillas para arrancar</h2>
+      <p class="intro">Para no empezar de cero, hay plantillas. Las tres principales vienen prendidas en todos los planes.</p>
+
+      <ul class="lista-git resumen">
+        <li><strong>Docs:</strong> informes, notas, propuestas, cualquier texto para compartir. Se exporta a Word, PDF, Markdown o Google Docs.</li>
+        <li><strong>Slides:</strong> presentaciones armadas conversando. Se exportan a PowerPoint, PDF o Google Slides.</li>
+        <li><strong>Design:</strong> diseños, prototipos interactivos, one-pagers y landings. Se exporta a PDF, PowerPoint, HTML o Canva, entre otros.</li>
+      </ul>
+
+      <p class="parrafo">En los planes pagos hay más, algunas todavía en beta: tableros de datos, planillas y pizarras. Las vas a ver al elegir qué querés que te arme.</p>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Tres</span>
+      <h2>Qué es Claude Design</h2>
+      <p class="intro">La plantilla para lo visual: diseños, prototipos interactivos, one-pagers, landing pages y mockups, armados conversando.</p>
+
+      <p class="parrafo">Le describís lo que querés, te muestra una primera versión y la ajustás <strong>con comentarios, editando directo o pidiéndole cambios</strong>. Vive adentro de Claude: lo usás en cualquier conversación, desde la pestaña Artifacts o desde Claude Code escribiendo <code>/design</code>.</p>
+      <p class="parrafo">Lo mejor viene al final: cuando el diseño está listo, se lo podés <strong>pasar a Claude Code</strong> para que lo convierta en un proyecto de verdad. Es un buen camino para tu proyecto del taller: primero lo ves, después lo construís.</p>
+
+      <div class="dato">
+        <span class="dato-titulo">Ojo con el link viejo</span>
+        <p>Claude Design tuvo un sitio aparte, <code>claude.ai/design</code>, que <strong>cierra el 14 de diciembre de 2026</strong>. Si tenés algo ahí, pasalo a Claude antes de esa fecha. Usa los mismos límites de tu plan que el resto de Claude.</p>
+      </div>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Cuatro</span>
+      <h2>Proyectos</h2>
+      <p class="intro">Un espacio por tema, con sus propias conversaciones, archivos e instrucciones.</p>
+
+      <p class="parrafo">Subís los documentos que Claude tiene que tener siempre a mano y le escribís instrucciones fijas: qué tono usar, desde qué rol responder, qué no hacer. Es <strong>el CLAUDE.md del chat</strong>: cada conversación nueva adentro del proyecto ya arranca sabiendo todo eso.</p>
+
+      <ul class="lista-git">
+        <li>Instrucciones que valen para todo el proyecto</li>
+        <li>Archivos que Claude lee siempre</li>
+        <li>En el plan gratis, hasta cinco proyectos</li>
+        <li>En los pagos, entra mucho más material</li>
+      </ul>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Cinco</span>
+      <h2>Conectores</h2>
+      <p class="intro">Le dan a Claude acceso a las apps que ya usás, para que lea información y haga cosas ahí sin que copies y pegues.</p>
+
+      <p class="parrafo">Se activan uno por uno desde la sección de conectores de la configuración, donde hay un directorio para elegir. Claude trabaja <strong>con tus mismos permisos</strong>: no puede ver nada que vos no puedas abrir. Por dentro, un conector es un <strong>MCP</strong>, que vemos en la clase 4.</p>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Seis</span>
+      <h2>Chat y Cowork ahora son uno</h2>
+      <p class="intro">Si escuchaste hablar de Cowork como algo aparte: ya no hay que elegir modo.</p>
+
+      <p class="parrafo">Todo lo que hacía Cowork (investigar, armar informes, planillas o presentaciones) ahora se puede pedir en <strong>cualquier conversación</strong>. Claude decide solo si tu pedido es una respuesta rápida o una tarea más larga. Para una investigación a fondo, escribí <code>/deep-research</code> o buscá «Research» en el botón <strong>+</strong>.</p>
+    </section>
+
+    <section class="bloque-git">
+      <span class="etiqueta">Para llevarse</span>
+      <h2>¿Dónde lo hago?</h2>
+      <ul class="lista-git resumen">
+        <li><strong>¿Algo para mostrar hoy?</strong> Un documento, unas slides, una herramienta chiquita: un artifact en el chat.</li>
+        <li><strong>¿Algo visual?</strong> Un prototipo, una landing, un one-pager: Claude Design.</li>
+        <li><strong>¿Un proyecto que crece?</strong> Con archivos, que se publica y vas a seguir tocando: Claude Code.</li>
+        <li>Si algo <strong>arrancó como artifact y creció</strong>, se pasa a Code.</li>
+      </ul>
+
+      <div class="dato">
+        <span class="dato-titulo">Fuentes</span>
+        <p>Todo esto sale del centro de ayuda oficial de Claude, que cambia seguido: <a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them" target="_blank" rel="noopener">artifacts</a>, <a href="https://support.claude.com/en/articles/14604416-get-started-with-claude-design" target="_blank" rel="noopener">Claude Design</a>, <a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">proyectos</a>, <a href="https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities" target="_blank" rel="noopener">conectores</a> y <a href="https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude" target="_blank" rel="noopener">chat y Cowork</a>. Si algo no coincide con lo que ves en la app, manda la app.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- EDITÁ ACÁ: el bloque de contacto. Si cambiás el mail, cambialo en los DOS
+       lugares: el href="mailto:..." y el texto del link. -->
+  <section class="contacto">
+    <span class="etiqueta">CONTACTO</span>
+    <h2>Cualquier consulta, escribime</h2>
+    <p>Dudas, inquietudes, preguntas técnicas: lo que sea, durante el taller o después. No hay pregunta demasiado básica.</p>
+    <a href="mailto:thiagovdonato@gmail.com">thiagovdonato@gmail.com</a>
+  </section>
+
+  <footer>Anfibia · Taller Cómo entrenar a tu IA</footer>
+</body>
+</html>
