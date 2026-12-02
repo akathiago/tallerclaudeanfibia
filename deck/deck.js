@@ -498,351 +498,333 @@ window.DECK = {
       "parte": "CLASE 2"
     },
     {
-      "archivo": "221-que-es-un-artifact.html",
-      "titulo": "Qué es un artifact",
-      "kicker": "83 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
-      "archivo": "222-plantillas-docs-slides-design.html",
-      "titulo": "Tres plantillas para arrancar",
-      "kicker": "84 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
-      "archivo": "223-que-es-claude-design.html",
-      "titulo": "Qué es Claude Design",
-      "kicker": "85 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
-      "archivo": "224-un-artifact-en-dos-minutos.html",
-      "titulo": "Momento en vivo · Un artifact en dos minutos",
-      "kicker": "86 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
-      "archivo": "225-proyectos-y-conectores.html",
-      "titulo": "Proyectos y conectores",
-      "kicker": "87 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
-      "archivo": "226-donde-lo-hago.html",
-      "titulo": "¿Dónde lo hago?",
-      "kicker": "88 / CLASE 2",
-      "parte": "CLASE 2"
-    },
-    {
       "archivo": "36-a-que-accede.html",
       "titulo": "A qué puede acceder",
-      "kicker": "89 / CLASE 2",
+      "kicker": "83 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "157-redes-de-seguridad.html",
       "titulo": "Dos redes de seguridad",
-      "kicker": "90 / CLASE 2",
+      "kicker": "84 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "90-resumen-por-que-importa.html",
       "titulo": "Por qué esto importa",
-      "kicker": "91 / CLASE 2",
+      "kicker": "85 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "91-resumen-nivel-1.html",
       "titulo": "Hábitos básicos",
-      "kicker": "92 / CLASE 2",
+      "kicker": "86 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "205-seis-comandos.html",
       "titulo": "Cuatro comandos clave",
-      "kicker": "93 / CLASE 2",
+      "kicker": "87 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "172-el-pacto.html",
       "titulo": "El pacto con tu agente",
-      "kicker": "94 / CLASE 2",
+      "kicker": "88 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "38-claude-md-clave.html",
       "titulo": "El archivo de instrucciones",
-      "kicker": "95 / CLASE 2",
+      "kicker": "89 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "73-que-va-en-cada-uno.html",
       "titulo": "Global y proyecto",
-      "kicker": "96 / CLASE 2",
+      "kicker": "90 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "189-en-vivo-claude-md-global.html",
       "titulo": "Momento en vivo: /claude-md-global",
-      "kicker": "97 / CLASE 2",
+      "kicker": "91 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "111-como-se-combinan.html",
       "titulo": "Cómo se combinan",
-      "kicker": "98 / CLASE 2",
+      "kicker": "92 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "158-memoria-automatica.html",
       "titulo": "Además, toma notas solo",
-      "kicker": "99 / CLASE 2",
+      "kicker": "93 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "217-claude-md-a-agents-md-clase-2.html",
       "titulo": "CLAUDE.md → AGENTS.md (repaso)",
-      "kicker": "100 / CLASE 2",
+      "kicker": "94 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "133-momento-en-vivo-talleranfibia.html",
       "titulo": "Momento en vivo · /talleranfibia",
-      "kicker": "101 / CLASE 2",
+      "kicker": "95 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "227-talleranfibia-por-dentro.html",
       "titulo": "Una skill es un archivo de texto",
+      "kicker": "96 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "117-que-es-una-skill.html",
+      "titulo": "Qué es una skill",
+      "kicker": "97 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "41-skills-taller.html",
+      "titulo": "Crear una skill",
+      "kicker": "98 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "77-las-skills-se-prestan.html",
+      "titulo": "Las skills se prestan",
+      "kicker": "99 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "122-skills-recomendadas.html",
+      "titulo": "Lo que vale la pena sumar",
+      "kicker": "100 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "159-plugins.html",
+      "titulo": "Plugins: skills en paquete",
+      "kicker": "101 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "221-que-es-un-artifact.html",
+      "titulo": "Qué es un artifact",
       "kicker": "102 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
-      "archivo": "134-chatear-pedir-prompt.html",
-      "titulo": "Momento en vivo · Chatear con la IA y pedirle un prompt",
+      "archivo": "222-plantillas-docs-slides-design.html",
+      "titulo": "Tres plantillas para arrancar",
       "kicker": "103 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
-      "archivo": "175-como-revisar.html",
-      "titulo": "Cómo revisar lo que hizo",
+      "archivo": "223-que-es-claude-design.html",
+      "titulo": "Qué es Claude Design",
       "kicker": "104 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
-      "archivo": "178-como-reportar-un-error.html",
-      "titulo": "Cómo reportar un error",
+      "archivo": "224-un-artifact-en-dos-minutos.html",
+      "titulo": "Momento en vivo · Un artifact en dos minutos",
       "kicker": "105 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "225-proyectos-y-conectores.html",
+      "titulo": "Proyectos y conectores",
+      "kicker": "106 / CLASE 2",
+      "parte": "CLASE 2"
+    },
+    {
+      "archivo": "226-donde-lo-hago.html",
+      "titulo": "¿Dónde lo hago?",
+      "kicker": "107 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "137-tarea-para-la-semana.html",
       "titulo": "Tarea para la semana",
-      "kicker": "106 / CLASE 2",
+      "kicker": "108 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "229-temas-de-claude-code.html",
       "titulo": "Bonus: Claude Code a tu gusto",
-      "kicker": "107 / CLASE 2",
+      "kicker": "109 / CLASE 2",
       "parte": "CLASE 2"
     },
     {
       "archivo": "199-separador-clase-3.html",
       "titulo": "Clase 3",
-      "kicker": "108 / CLASE 3",
-      "parte": "CLASE 3"
-    },
-    {
-      "archivo": "117-que-es-una-skill.html",
-      "titulo": "Qué es una skill",
-      "kicker": "109 / CLASE 3",
-      "parte": "CLASE 3"
-    },
-    {
-      "archivo": "41-skills-taller.html",
-      "titulo": "Crear una skill",
       "kicker": "110 / CLASE 3",
-      "parte": "CLASE 3"
-    },
-    {
-      "archivo": "77-las-skills-se-prestan.html",
-      "titulo": "Las skills se prestan",
-      "kicker": "111 / CLASE 3",
-      "parte": "CLASE 3"
-    },
-    {
-      "archivo": "122-skills-recomendadas.html",
-      "titulo": "Lo que vale la pena sumar",
-      "kicker": "112 / CLASE 3",
-      "parte": "CLASE 3"
-    },
-    {
-      "archivo": "159-plugins.html",
-      "titulo": "Plugins: skills en paquete",
-      "kicker": "113 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "181-tablero-de-referencias.html",
       "titulo": "Armá un tablero de referencias",
-      "kicker": "114 / CLASE 3",
+      "kicker": "111 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "160-mostrale-no-le-describas.html",
       "titulo": "Mostrale, no le describas",
-      "kicker": "115 / CLASE 3",
+      "kicker": "112 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "161-salir-de-lo-promedio.html",
       "titulo": "Salir de la estética por defecto",
-      "kicker": "116 / CLASE 3",
+      "kicker": "113 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "136-que-es-localhost.html",
       "titulo": "Qué es localhost",
-      "kicker": "117 / CLASE 3",
+      "kicker": "114 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "87-del-localhost-a-internet.html",
       "titulo": "Si tu proyecto va a internet",
-      "kicker": "118 / CLASE 3",
+      "kicker": "115 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "190-tarea-clase-3.html",
       "titulo": "Tarea de la clase 3",
-      "kicker": "119 / CLASE 3",
+      "kicker": "116 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "200-separador-clase-4.html",
       "titulo": "Clase 4",
-      "kicker": "120 / CLASE 4",
+      "kicker": "117 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "138-ultima-clase-apertura.html",
       "titulo": "Última clase · apertura",
-      "kicker": "121 / CLASE 4",
+      "kicker": "118 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "139-mapa-de-hoy.html",
       "titulo": "El mapa de hoy",
-      "kicker": "122 / CLASE 4",
+      "kicker": "119 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "140-que-es-un-subagente.html",
       "titulo": "Qué es un subagente",
-      "kicker": "123 / CLASE 4",
+      "kicker": "120 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "141-como-funciona-un-subagente.html",
       "titulo": "Cómo funciona un subagente",
-      "kicker": "124 / CLASE 4",
+      "kicker": "121 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "142-un-hilo-o-varios.html",
       "titulo": "Un solo hilo o varios",
-      "kicker": "125 / CLASE 4",
+      "kicker": "122 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "143-subagentes-en-vivo.html",
       "titulo": "Subagentes en vivo",
-      "kicker": "126 / CLASE 4",
+      "kicker": "123 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "144-cuando-usar-subagentes.html",
       "titulo": "Cuándo usar subagentes",
-      "kicker": "127 / CLASE 4",
+      "kicker": "124 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "145-sin-mcp-con-mcp.html",
       "titulo": "Sin MCP, con MCP",
-      "kicker": "128 / CLASE 4",
+      "kicker": "125 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "146-como-funciona-un-mcp.html",
       "titulo": "Cómo funciona un MCP",
-      "kicker": "129 / CLASE 4",
+      "kicker": "126 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "147-mcp-en-vivo.html",
       "titulo": "Un MCP andando",
-      "kicker": "130 / CLASE 4",
+      "kicker": "127 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "148-como-instalar-un-mcp.html",
       "titulo": "Cómo instalar un MCP",
-      "kicker": "131 / CLASE 4",
+      "kicker": "128 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "149-que-es-una-api.html",
       "titulo": "Qué es una API",
-      "kicker": "132 / CLASE 4",
+      "kicker": "129 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "150-una-api-por-dentro.html",
       "titulo": "Una API por dentro",
-      "kicker": "133 / CLASE 4",
+      "kicker": "130 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "151-donde-te-cruzas-una-api.html",
       "titulo": "Dónde te cruzás una API",
-      "kicker": "134 / CLASE 4",
+      "kicker": "131 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "162-que-trabaje-solo.html",
       "titulo": "Que trabaje mientras no estás",
-      "kicker": "135 / CLASE 4",
+      "kicker": "132 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "152-cuatro-piezas.html",
       "titulo": "Cuatro piezas, un agente",
-      "kicker": "136 / CLASE 4",
+      "kicker": "133 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "179-tu-proyecto-en-tres-minutos.html",
       "titulo": "Tu proyecto en tres minutos",
-      "kicker": "137 / CLASE 4",
+      "kicker": "134 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "163-mapa-para-seguir.html",
       "titulo": "No pierdas el hilo",
-      "kicker": "138 / CLASE 4",
+      "kicker": "135 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "153-tarea-final.html",
       "titulo": "Tarea final",
-      "kicker": "139 / CLASE 4",
+      "kicker": "136 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "110-contacto.html",
       "titulo": "Cualquier consulta, escribime",
-      "kicker": "140 / CLASE 4",
+      "kicker": "137 / CLASE 4",
       "parte": "CLASE 4"
     }
   ]
