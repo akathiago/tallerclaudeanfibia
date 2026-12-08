@@ -435,6 +435,24 @@
   window.addEventListener("hashchange", function () {
     render(indiceDelHash());
   });
+
+  /* Una slide puede pedir saltar a otra (el índice de clases). Pide por nombre
+     de archivo, no por número, así sigue andando cuando se agregan slides.
+     Solo se acepta si el mensaje viene de una de las slides cargadas. */
+  window.addEventListener("message", function (evento) {
+    var datos = evento.data;
+    if (!datos || datos.tipo !== "deck-ir" || typeof datos.archivo !== "string") return;
+    var desdeUnaSlide = buffers.some(function (buffer) {
+      return buffer.contentWindow === evento.source;
+    });
+    if (!desdeUnaSlide) return;
+    for (var i = 0; i < slides.length; i++) {
+      if (slides[i].archivo === datos.archivo) {
+        render(i);
+        return;
+      }
+    }
+  });
   window.addEventListener("resize", encajar);
   document.addEventListener("mousemove", mostrarControles);
   document.addEventListener("click", mostrarControles);
