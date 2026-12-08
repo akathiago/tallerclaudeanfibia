@@ -1,0 +1,186 @@
+<!doctype html>
+<!--
+  ══════════════════════════════════════════════════════════════════
+  ANFIBIA · SLIDE DE CONTENIDO — 1920 × 1080 (16:9)
+  ══════════════════════════════════════════════════════════════════
+
+  CÓMO USARLO
+  1. Abrí este archivo con doble click (se abre en tu navegador).
+  2. Para editarlo, abrilo con el Bloc de notas / TextEdit / VS Code.
+  3. Buscá los comentarios que dicen "EDITÁ ACÁ" y cambiá SOLO ese texto.
+  4. Guardá y refrescá el navegador (F5).
+
+  Este slide tiene DOS COLUMNAS: el texto principal a la izquierda y una
+  caja de ejemplo a la derecha. Si no querés la caja, borrá todo el bloque
+  que empieza en <aside class="ejemplo"> y termina en </aside>.
+
+  NO TOQUES el bloque <style>.
+  ══════════════════════════════════════════════════════════════════
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA — Referencias: criterio, no disfraz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 40px 70px 36px; }
+  .titulo { font-size: 80px; margin-bottom: 14px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 26px; line-height: 1.4; margin-bottom: 26px; }
+  .cuatro { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; flex: 1; }
+  .lado { display: flex; flex-direction: column; }
+  .etq { font-family: var(--fuente-pixel); font-size: 14px; padding: 7px 12px; align-self: flex-start; margin-bottom: 12px; border: 3px solid var(--black); background: var(--paper); }
+  .etq.b { background: var(--acento); }
+  .captura { border: 3px solid var(--black); box-shadow: 8px 8px 0 var(--black); background: #fff; aspect-ratio: 1440 / 900; overflow: hidden; }
+  .captura img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .como { font-family: var(--fuente-mono); font-size: 16px; line-height: 1.45; margin-top: 18px; }
+  .lectura { font-family: var(--fuente-lectura); font-size: 21px; line-height: 1.42; margin-top: 8px; }
+  .pie { margin-top: 22px; }
+
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">117 / 160</div></div>
+  <div class="cuerpo">
+    <p class="kicker">ESTÉTICA · MISMAS REFERENCIAS, CINCO RESULTADOS</p><h2 class="titulo">Referencias: criterio, no disfraz</h2>
+    <p class="bajada">Mismo pedido y mismas referencias: carteles pintados, fileteado, papel madera, pizarrón, tickets de balanza.</p>
+    <div class="cuatro">
+      <div class="lado"><span class="etq">DISFRAZ</span><div class="captura"><img src="media/panaderia-con-referencias.jpg" alt="Landing de La Flor de Boedo con fileteado, toldo a rayas y un sello de barrio."></div><p class="como">Referencias como adorno</p><p class="lectura">Copió el fileteado, el toldo y el sello. Parece un decorado de época.</p></div>
+      <div class="lado"><span class="etq b">CRITERIO</span><div class="captura"><img src="media/panaderia-con-criterio.jpg" alt="Landing de La Moderna: franja roja, papel madera de fondo y una nota escrita a mano con la tanda del día."></div><p class="como">Como criterio, sin skill</p><p class="lectura">Mejor: papel madera, rojo, nota en tiza. Quedan tics: mayúsculas espaciadas, puntos medios, letra de máquina.</p></div>
+      <div class="lado"><span class="etq b">/FRONTEND-DESIGN</span><div class="captura"><img src="media/panaderia-con-frontend-design.jpg" alt="Landing de La Flor de Boedo: un cartel rojo enorme sobre papel madera, enmarcado con doble filete."></div><p class="como">+ la skill oficial</p><p class="lectura">Sin tics: un solo gesto fuerte, el cartel. Pero repite el nombre de la primera.</p></div>
+      <div class="lado"><span class="etq b">FABLE, SIN SKILL</span><div class="captura"><img src="media/panaderia-con-fable.jpg" alt="Landing de La Flor de Almagro: cartel crema con letras azules en cursiva y rojas en bloque con sombra, sobre papel madera."></div><p class="como">Otro modelo, sin skill</p><p class="lectura">Parece pintado por un letrista y cambió la paleta. Pero es la tercera «La Flor de…», con título centrado y un botón.</p></div>
+      <div class="lado"><span class="etq b">IMPECCABLE</span><div class="captura"><img src="media/panaderia-con-impeccable.jpg" alt="Landing de la panadería Santa Rita: cartel rojo con letras doradas y un pizarrón verde con los precios del día escritos en tiza."></div><p class="como">+ la skill Impeccable</p><p class="lectura">La más útil: precios reales y el chipá que «se terminó». Volvieron las mayúsculas espaciadas y la flechita.</p></div>
+    </div>
+    <div class="pie"><div class="meta">Ni la skill ni el modelo te ahorran mirar: revisá el resultado con tus referencias al lado</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>
