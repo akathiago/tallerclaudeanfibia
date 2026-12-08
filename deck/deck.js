@@ -690,141 +690,237 @@ window.DECK = {
       "parte": "CLASE 3"
     },
     {
+      "archivo": "234-git-no-es-github.html",
+      "titulo": "Git no es GitHub",
+      "kicker": "115 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "235-cada-cambio-queda-guardado.html",
+      "titulo": "Cada cambio queda guardado",
+      "kicker": "116 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "236-github-no-es-un-drive.html",
+      "titulo": "GitHub no es un Drive",
+      "kicker": "117 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "237-ramas-una-copia.html",
+      "titulo": "Ramas: una copia para probar",
+      "kicker": "118 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "238-las-decisiones-son-tuyas.html",
+      "titulo": "Las decisiones son tuyas",
+      "kicker": "119 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "239-de-cero-a-github.html",
+      "titulo": "De cero a GitHub",
+      "kicker": "120 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "242-palabras-clave-git.html",
+      "titulo": "Las palabras clave",
+      "kicker": "121 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "243-caso-subir-y-publicar.html",
+      "titulo": "Caso 1 · Subir y publicar",
+      "kicker": "122 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "244-caso-dos-compus.html",
+      "titulo": "Caso 2 · Dos compus, un proyecto",
+      "kicker": "123 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "245-caso-gente-en-tu-repo.html",
+      "titulo": "Caso 3 · Gente en tu repo",
+      "kicker": "124 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "246-caso-colaborar-en-otro-repo.html",
+      "titulo": "Caso 4 · Colaborar en el repo de otro",
+      "kicker": "125 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "240-lo-que-vas-a-ver-en-github.html",
+      "titulo": "Lo que vas a ver en GitHub",
+      "kicker": "126 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "241-vs-code-ver-lo-que-cambio.html",
+      "titulo": "VS Code: ver lo que cambió",
+      "kicker": "127 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
       "archivo": "87-del-localhost-a-internet.html",
       "titulo": "Si tu proyecto va a internet",
-      "kicker": "115 / CLASE 3",
+      "kicker": "128 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "145-sin-mcp-con-mcp.html",
+      "titulo": "Sin MCP, con MCP",
+      "kicker": "129 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "231-por-que-se-llama-mcp.html",
+      "titulo": "Por qué se llama MCP",
+      "kicker": "130 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "232-conector-o-mcp.html",
+      "titulo": "¿Conector o MCP?",
+      "kicker": "131 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "233-conectores-mas-comunes.html",
+      "titulo": "Los conectores más comunes",
+      "kicker": "132 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "146-como-funciona-un-mcp.html",
+      "titulo": "Cómo funciona un MCP",
+      "kicker": "133 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "147-mcp-en-vivo.html",
+      "titulo": "Un MCP andando",
+      "kicker": "134 / CLASE 3",
+      "parte": "CLASE 3"
+    },
+    {
+      "archivo": "148-como-instalar-un-mcp.html",
+      "titulo": "Cómo instalar un MCP",
+      "kicker": "135 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "190-tarea-clase-3.html",
       "titulo": "Tarea de la clase 3",
-      "kicker": "116 / CLASE 3",
+      "kicker": "136 / CLASE 3",
       "parte": "CLASE 3"
     },
     {
       "archivo": "200-separador-clase-4.html",
       "titulo": "Clase 4",
-      "kicker": "117 / CLASE 4",
+      "kicker": "137 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "138-ultima-clase-apertura.html",
       "titulo": "Última clase · apertura",
-      "kicker": "118 / CLASE 4",
+      "kicker": "138 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "139-mapa-de-hoy.html",
       "titulo": "El mapa de hoy",
-      "kicker": "119 / CLASE 4",
+      "kicker": "139 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "140-que-es-un-subagente.html",
       "titulo": "Qué es un subagente",
-      "kicker": "120 / CLASE 4",
+      "kicker": "140 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "141-como-funciona-un-subagente.html",
       "titulo": "Cómo funciona un subagente",
-      "kicker": "121 / CLASE 4",
+      "kicker": "141 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "142-un-hilo-o-varios.html",
       "titulo": "Un solo hilo o varios",
-      "kicker": "122 / CLASE 4",
+      "kicker": "142 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "143-subagentes-en-vivo.html",
       "titulo": "Subagentes en vivo",
-      "kicker": "123 / CLASE 4",
+      "kicker": "143 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "144-cuando-usar-subagentes.html",
       "titulo": "Cuándo usar subagentes",
-      "kicker": "124 / CLASE 4",
-      "parte": "CLASE 4"
-    },
-    {
-      "archivo": "145-sin-mcp-con-mcp.html",
-      "titulo": "Sin MCP, con MCP",
-      "kicker": "125 / CLASE 4",
-      "parte": "CLASE 4"
-    },
-    {
-      "archivo": "146-como-funciona-un-mcp.html",
-      "titulo": "Cómo funciona un MCP",
-      "kicker": "126 / CLASE 4",
-      "parte": "CLASE 4"
-    },
-    {
-      "archivo": "147-mcp-en-vivo.html",
-      "titulo": "Un MCP andando",
-      "kicker": "127 / CLASE 4",
-      "parte": "CLASE 4"
-    },
-    {
-      "archivo": "148-como-instalar-un-mcp.html",
-      "titulo": "Cómo instalar un MCP",
-      "kicker": "128 / CLASE 4",
+      "kicker": "144 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "149-que-es-una-api.html",
       "titulo": "Qué es una API",
-      "kicker": "129 / CLASE 4",
+      "kicker": "145 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "150-una-api-por-dentro.html",
       "titulo": "Una API por dentro",
-      "kicker": "130 / CLASE 4",
+      "kicker": "146 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "151-donde-te-cruzas-una-api.html",
       "titulo": "Dónde te cruzás una API",
-      "kicker": "131 / CLASE 4",
+      "kicker": "147 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "162-que-trabaje-solo.html",
       "titulo": "Que trabaje mientras no estás",
-      "kicker": "132 / CLASE 4",
+      "kicker": "148 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "152-cuatro-piezas.html",
       "titulo": "Cuatro piezas, un agente",
-      "kicker": "133 / CLASE 4",
+      "kicker": "149 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "179-tu-proyecto-en-tres-minutos.html",
       "titulo": "Tu proyecto en tres minutos",
-      "kicker": "134 / CLASE 4",
+      "kicker": "150 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "163-mapa-para-seguir.html",
       "titulo": "No pierdas el hilo",
-      "kicker": "135 / CLASE 4",
+      "kicker": "151 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "153-tarea-final.html",
       "titulo": "Tarea final",
-      "kicker": "136 / CLASE 4",
+      "kicker": "152 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "110-contacto.html",
       "titulo": "Cualquier consulta, escribime",
-      "kicker": "137 / CLASE 4",
+      "kicker": "153 / CLASE 4",
       "parte": "CLASE 4"
     }
   ]
