@@ -1,0 +1,194 @@
+<!doctype html>
+<!--
+  ══════════════════════════════════════════════════════════════════
+  ANFIBIA · SLIDE DE CONTENIDO — 1920 × 1080 (16:9)
+  ══════════════════════════════════════════════════════════════════
+
+  CÓMO USARLO
+  1. Abrí este archivo con doble click (se abre en tu navegador).
+  2. Para editarlo, abrilo con el Bloc de notas / TextEdit / VS Code.
+  3. Buscá los comentarios que dicen "EDITÁ ACÁ" y cambiá SOLO ese texto.
+  4. Guardá y refrescá el navegador (F5).
+
+  Este slide tiene DOS COLUMNAS: el texto principal a la izquierda y una
+  caja de ejemplo a la derecha. Si no querés la caja, borrá todo el bloque
+  que empieza en <aside class="ejemplo"> y termina en </aside>.
+
+  NO TOQUES el bloque <style>.
+  ══════════════════════════════════════════════════════════════════
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA — Lo que quedó afuera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 14px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 30px; max-width: 1500px; }
+  .pie { margin-top: 24px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+  a.ln { color: inherit; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-color: var(--electric); }
+  a.ln:hover { background: var(--black); color: var(--paper); text-decoration: none; }
+
+  .grilla { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 1fr 1fr; gap: 22px; flex: 1; }
+  .k { border: 3px solid var(--black); background: var(--paper); box-shadow: 8px 8px 0 var(--black); padding: 24px 26px; display: flex; flex-direction: column; }
+  .k .chip { color: var(--electric); margin-bottom: 10px; }
+  .k strong { font-family: var(--fuente-titulo); font-weight: 900; font-size: 34px; line-height: 1; text-transform: uppercase; margin-bottom: 12px; }
+  .k p { font-family: var(--fuente-lectura); font-size: 24px; line-height: 1.38; }
+  .k.alerta { background: var(--black); color: var(--paper); }
+  .k.alerta .chip { color: var(--pink); }
+
+  /* ajuste */ .k { justify-content: center; } .k strong { font-size: 38px; } .k p { font-size: 27px; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">169 / 174</div></div>
+  <div class="cuerpo">
+    <p class="kicker">PARA SEGUIR EXPLORANDO</p><h2 class="titulo">Lo que quedó afuera</h2>
+    <p class="bajada">Ocho puertas que el taller no llegó a abrir. Todas se pueden probar con lo que ya sabés.</p>
+    
+    <div class="grilla">
+      <div class="k"><span class="chip">01</span><strong>Investigar con fuentes</strong><p>Le cargás 50 PDFs y le preguntás. Research de Claude y <a class="ln" href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM</a>.</p></div>
+      <div class="k"><span class="chip">02</span><strong>Modelos en tu compu</strong><p>IA que corre sin internet y sin mandar tus datos a nadie: <a class="ln" href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> y <a class="ln" href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio</a>.</p></div>
+      <div class="k"><span class="chip">03</span><strong>Automatizar sin código</strong><p>«Cuando llega un mail, que Claude lo resuma y lo pase a una planilla.» Con <a class="ln" href="https://n8n.io" target="_blank" rel="noopener">n8n</a>.</p></div>
+      <div class="k"><span class="chip">04</span><strong>Hooks</strong><p>Reglas que corren solas antes o después de cada acción del agente: avisar, chequear, frenar.</p></div>
+      <div class="k"><span class="chip">05</span><strong>Tu propio agente</strong><p>Las cuatro piezas que vimos, armadas por vos con el <a class="ln" href="https://platform.claude.com/docs/en/agent-sdk/overview" target="_blank" rel="noopener">Agent SDK</a>.</p></div>
+      <div class="k"><span class="chip">06</span><strong>Tu propio MCP</strong><p>Conectar Claude a algo que todavía no tiene conector. Se arma con <a class="ln" href="https://modelcontextprotocol.io" target="_blank" rel="noopener">el estándar MCP</a>.</p></div>
+      <div class="k"><span class="chip">07</span><strong>Harness engineering</strong><p>Todo lo que rodea al modelo (herramientas, memoria, permisos) y que hace que un agente ande bien.</p></div>
+      <div class="k alerta"><span class="chip">08</span><strong>Prompt injection</strong><p>Un texto escondido en una web le da órdenes a tu agente. El riesgo que viene con todo lo de hoy.</p></div>
+    </div>
+    <div class="pie"><div class="meta">Elegí una y pedile a Claude que te la explique con un ejemplo tuyo</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>

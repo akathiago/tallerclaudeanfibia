@@ -1014,21 +1014,39 @@ window.DECK = {
       "parte": "CLASE 4"
     },
     {
+      "archivo": "265-lo-que-quedo-afuera.html",
+      "titulo": "Lo que quedó afuera",
+      "kicker": "169 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "266-las-apps-desde-claude.html",
+      "titulo": "Las apps ahora se usan desde Claude",
+      "kicker": "170 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "267-recursos-claude-y-agentes.html",
+      "titulo": "Para seguir aprendiendo",
+      "kicker": "171 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
       "archivo": "163-mapa-para-seguir.html",
       "titulo": "No pierdas el hilo",
-      "kicker": "169 / CLASE 4",
+      "kicker": "172 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "153-tarea-final.html",
       "titulo": "Tarea final",
-      "kicker": "170 / CLASE 4",
+      "kicker": "173 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "110-contacto.html",
       "titulo": "Cualquier consulta, escribime",
-      "kicker": "171 / CLASE 4",
+      "kicker": "174 / CLASE 4",
       "parte": "CLASE 4"
     }
   ]

@@ -1,0 +1,205 @@
+<!doctype html>
+<!--
+  ══════════════════════════════════════════════════════════════════
+  ANFIBIA · SLIDE DE CONTENIDO — 1920 × 1080 (16:9)
+  ══════════════════════════════════════════════════════════════════
+
+  CÓMO USARLO
+  1. Abrí este archivo con doble click (se abre en tu navegador).
+  2. Para editarlo, abrilo con el Bloc de notas / TextEdit / VS Code.
+  3. Buscá los comentarios que dicen "EDITÁ ACÁ" y cambiá SOLO ese texto.
+  4. Guardá y refrescá el navegador (F5).
+
+  Este slide tiene DOS COLUMNAS: el texto principal a la izquierda y una
+  caja de ejemplo a la derecha. Si no querés la caja, borrá todo el bloque
+  que empieza en <aside class="ejemplo"> y termina en </aside>.
+
+  NO TOQUES el bloque <style>.
+  ══════════════════════════════════════════════════════════════════
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA — Para seguir aprendiendo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 14px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 30px; max-width: 1500px; }
+  .pie { margin-top: 24px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+  a.ln { color: inherit; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; text-decoration-color: var(--electric); }
+  a.ln:hover { background: var(--black); color: var(--paper); text-decoration: none; }
+
+  .dos { display: grid; grid-template-columns: 1.2fr 1fr; gap: 46px; flex: 1; }
+  .lista { display: grid; grid-template-rows: repeat(4, 1fr); gap: 16px; }
+  .r { border: 3px solid var(--black); background: var(--paper); box-shadow: 8px 8px 0 var(--black); padding: 16px 26px; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 24px; align-content: center; }
+  .r strong { font-family: var(--fuente-titulo); font-weight: 900; font-size: 34px; text-transform: uppercase; line-height: 1; }
+  .r p { grid-column: 1 / 2; font-family: var(--fuente-lectura); font-size: 25px; line-height: 1.35; margin-top: 8px; max-width: none; }
+  .r span { grid-row: 1 / 3; grid-column: 2; align-self: center; font-family: var(--fuente-mono); font-size: 20px; }
+  .santi { background: var(--acento); border: 3px solid var(--black); box-shadow: 10px 10px 0 var(--black); padding: 34px 38px; display: flex; flex-direction: column; }
+  .santi .chip { margin-bottom: 16px; }
+  .santi strong { font-family: var(--fuente-titulo); font-weight: 900; font-size: 48px; line-height: 1; text-transform: uppercase; margin-bottom: 22px; }
+  .santi ol { list-style: none; counter-reset: n; display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+  .santi li { counter-increment: n; font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.25; padding-left: 52px; position: relative; }
+  .santi li::before { content: counter(n, decimal-leading-zero); position: absolute; left: 0; top: 4px; font-family: var(--fuente-pixel); font-size: 18px; }
+  .santi p { margin-top: auto; font-family: var(--fuente-lectura); font-size: 25px; line-height: 1.4; max-width: none; }
+  .santi a.ln { text-decoration-color: var(--black); }
+
+  /* ajuste */ .santi { justify-content: center; } .santi ol { gap: 22px; margin-bottom: 34px; } .santi li { font-size: 36px; } .santi p { margin-top: 0; font-size: 27px; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">171 / 174</div></div>
+  <div class="cuerpo">
+    <p class="kicker">RECURSOS · CLAUDE Y AGENTES</p><h2 class="titulo">Para seguir aprendiendo</h2>
+    <p class="bajada">Lo oficial para ir a la fuente, y alguien que lo explica en castellano.</p>
+    
+    <div class="dos">
+      <div class="lista">
+        <div class="r"><strong>Anthropic Academy</strong><p>Cursos gratis de Claude, Claude Code y MCP, hechos por Anthropic.</p><span><a class="ln" href="https://anthropic.skilljar.com" target="_blank" rel="noopener">anthropic.skilljar.com</a></span></div>
+        <div class="r"><strong>Docs de Claude Code</strong><p>El manual oficial: skills, subagentes, hooks, MCP. Se actualiza seguido.</p><span><a class="ln" href="https://code.claude.com/docs" target="_blank" rel="noopener">code.claude.com/docs</a></span></div>
+        <div class="r"><strong>Building effective agents</strong><p>El texto de Anthropic sobre cómo se arma un agente que funciona.</p><span><a class="ln" href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">anthropic.com/engineering</a></span></div>
+        <div class="r"><strong>Claude Cookbooks</strong><p>Recetas con código para copiar: agentes, herramientas, búsqueda.</p><span><a class="ln" href="https://github.com/anthropics/claude-cookbooks" target="_blank" rel="noopener">github.com/anthropics</a></span></div>
+      </div>
+      <aside class="santi">
+        <span class="chip">EN CASTELLANO · <a class="ln" href="https://x.com/santtiagom_" target="_blank" rel="noopener">@santtiagom_</a></span>
+        <strong>Los cuatro artículos de Santi</strong>
+        <ol><li>Agentes de IA 101</li><li>Harness engineering, explicado desde cero</li><li>Cómo funciona realmente Claude Code</li><li>Skills en Claude Code: la guía completa</li></ol>
+        <p>Explica fácil, tengas o no conocimientos técnicos. Están todos en <a class="ln" href="https://x.com/santtiagom_/status/2129967455388758237" target="_blank" rel="noopener">este posteo</a>.</p>
+      </aside>
+    </div>
+    <div class="pie"><div class="meta">Los links abren en otra pestaña</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>
