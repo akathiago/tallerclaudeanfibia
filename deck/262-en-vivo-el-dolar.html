@@ -1,0 +1,193 @@
+<!doctype html>
+<!--
+  ══════════════════════════════════════════════════════════════════
+  ANFIBIA · SLIDE DE CONTENIDO — 1920 × 1080 (16:9)
+  ══════════════════════════════════════════════════════════════════
+
+  CÓMO USARLO
+  1. Abrí este archivo con doble click (se abre en tu navegador).
+  2. Para editarlo, abrilo con el Bloc de notas / TextEdit / VS Code.
+  3. Buscá los comentarios que dicen "EDITÁ ACÁ" y cambiá SOLO ese texto.
+  4. Guardá y refrescá el navegador (F5).
+
+  Este slide tiene DOS COLUMNAS: el texto principal a la izquierda y una
+  caja de ejemplo a la derecha. Si no querés la caja, borrá todo el bloque
+  que empieza en <aside class="ejemplo"> y termina en </aside>.
+
+  NO TOQUES el bloque <style>.
+  ══════════════════════════════════════════════════════════════════
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA — En vivo: el dólar en tu página</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 16px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 34px; max-width: 1500px; }
+  .pie { margin-top: 26px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+
+  .dos { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; flex: 1; }
+  .prompt { border: 3px solid var(--black); background: var(--acento); box-shadow: 10px 10px 0 var(--black); padding: 36px 40px; display: flex; flex-direction: column; }
+  .prompt .chip { margin-bottom: 20px; }
+  .prompt p { font-family: var(--fuente-lectura); font-size: 38px; line-height: 1.35; max-width: none; }
+  .prompt em { margin-top: auto; font-style: normal; font-family: var(--fuente-mono); font-size: 22px; }
+  .codigo { background: var(--black); color: var(--paper); padding: 36px 40px; display: flex; flex-direction: column; }
+  .codigo .chip { color: var(--gray); margin-bottom: 12px; }
+  .codigo pre { font-family: var(--fuente-mono); font-size: 27px; line-height: 1.5; margin-bottom: 30px; white-space: pre-wrap; }
+  .codigo pre b { color: var(--acento); font-weight: 700; }
+
+  /* ajuste */ .prompt { justify-content: center; } .prompt p { font-size: 50px; } .prompt em { margin-top: 40px; font-size: 26px; } .codigo { justify-content: center; } .codigo pre { font-size: 29px; } .dos { grid-template-columns: 0.85fr 1.25fr; } .prompt p { font-size: 44px; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">164 / 171</div></div>
+  <div class="cuerpo">
+    <p class="kicker">API · MOMENTO EN VIVO</p><h2 class="titulo">En vivo: el dólar en tu página</h2>
+    <p class="bajada">Una API abierta, un prompt y dos minutos.</p>
+    
+    <div class="dos">
+      <div class="prompt"><span class="chip">EL PROMPT</span><p>«Armame una página que muestre el dólar blue y el oficial de hoy usando DolarApi. Que se actualice sola cada vez que la abro.»</p><em>Sin llave, sin cuenta, sin costo.</em></div>
+      <div class="codigo"><span class="chip"># LO QUE PIDE LA PÁGINA</span><pre>GET https://dolarapi.com/v1/dolares/blue</pre><span class="chip"># LO QUE VUELVE</span><pre>{
+  "casa": "blue",
+  "compra": 1655,
+  "venta": <b>1675</b>,
+  "fechaActualizacion": "2026-12-10T15:05"
+}</pre></div>
+    </div>
+    <div class="pie"><div class="meta">Los números son de cuando armé la slide: en clase van a ser otros</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>

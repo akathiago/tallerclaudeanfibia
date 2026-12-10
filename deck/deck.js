@@ -924,69 +924,111 @@ window.DECK = {
       "parte": "CLASE 4"
     },
     {
+      "archivo": "263-una-tarea-larga.html",
+      "titulo": "Una tarea larga, repartida",
+      "kicker": "154 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
       "archivo": "143-subagentes-en-vivo.html",
       "titulo": "Subagentes en vivo",
-      "kicker": "154 / CLASE 4",
+      "kicker": "155 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "144-cuando-usar-subagentes.html",
       "titulo": "Cuándo usar subagentes",
-      "kicker": "155 / CLASE 4",
+      "kicker": "156 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "264-lo-que-cuestan-los-subagentes.html",
+      "titulo": "Antes de repartir, pensalo",
+      "kicker": "157 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "149-que-es-una-api.html",
       "titulo": "Qué es una API",
-      "kicker": "156 / CLASE 4",
+      "kicker": "158 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "150-una-api-por-dentro.html",
       "titulo": "Una API por dentro",
-      "kicker": "157 / CLASE 4",
+      "kicker": "159 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "258-que-es-un-wrapper.html",
+      "titulo": "Qué es un wrapper",
+      "kicker": "160 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "259-muchas-apps-pocos-proveedores.html",
+      "titulo": "Muchas apps, pocos proveedores",
+      "kicker": "161 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "260-apps-de-fotos-por-dentro.html",
+      "titulo": "Las apps de fotos con IA, por dentro",
+      "kicker": "162 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "261-no-todas-las-apis-son-iguales.html",
+      "titulo": "No todas las APIs son iguales",
+      "kicker": "163 / CLASE 4",
+      "parte": "CLASE 4"
+    },
+    {
+      "archivo": "262-en-vivo-el-dolar.html",
+      "titulo": "En vivo: el dólar en tu página",
+      "kicker": "164 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "151-donde-te-cruzas-una-api.html",
       "titulo": "Dónde te cruzás una API",
-      "kicker": "158 / CLASE 4",
+      "kicker": "165 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "162-que-trabaje-solo.html",
       "titulo": "Que trabaje mientras no estás",
-      "kicker": "159 / CLASE 4",
+      "kicker": "166 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "152-cuatro-piezas.html",
       "titulo": "Cuatro piezas, un agente",
-      "kicker": "160 / CLASE 4",
+      "kicker": "167 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "179-tu-proyecto-en-tres-minutos.html",
       "titulo": "Tu proyecto en tres minutos",
-      "kicker": "161 / CLASE 4",
+      "kicker": "168 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "163-mapa-para-seguir.html",
       "titulo": "No pierdas el hilo",
-      "kicker": "162 / CLASE 4",
+      "kicker": "169 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "153-tarea-final.html",
       "titulo": "Tarea final",
-      "kicker": "163 / CLASE 4",
+      "kicker": "170 / CLASE 4",
       "parte": "CLASE 4"
     },
     {
       "archivo": "110-contacto.html",
       "titulo": "Cualquier consulta, escribime",
-      "kicker": "164 / CLASE 4",
+      "kicker": "171 / CLASE 4",
       "parte": "CLASE 4"
     }
   ]
