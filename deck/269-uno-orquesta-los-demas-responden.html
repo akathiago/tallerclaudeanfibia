@@ -1,0 +1,214 @@
+<!doctype html>
+<!--
+  ANFIBIA · SLIDE CON GRÁFICO · 1920 × 1080
+  Para editar: cambiá solo el texto que está entre etiquetas.
+  No toques el bloque <style> ni los números de los <svg>.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA · Uno orquesta, los demás responden</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 16px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 34px; max-width: 1500px; }
+  .pie { margin-top: 26px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+
+
+  .titulo { margin-bottom: 20px; }
+  .graf { flex: 1; min-height: 0; width: 100%; display: block; }
+  .graf text { fill: var(--black); }
+  .t { font-family: var(--fuente-titulo); font-weight: 900; text-transform: uppercase; letter-spacing: -0.02em; }
+  .p { font-family: var(--fuente-pixel); }
+  .m { font-family: var(--fuente-mono); }
+  .l { font-family: var(--fuente-lectura); }
+  .graf .inv { fill: var(--cream); } .graf .li { fill: var(--lime); } .graf .az { fill: var(--electric); } .graf .ro { fill: var(--pink); }
+  .c { stroke: var(--black); stroke-width: 4; }
+  .ida { stroke: var(--electric); stroke-width: 6; fill: none; }
+  .vuelta { stroke: var(--pink); stroke-width: 6; fill: none; stroke-dasharray: 14 10; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">153 / 178</div></div>
+  <div class="cuerpo">
+    <p class="kicker">SUBAGENTES</p><h2 class="titulo">Uno orquesta, los demás responden</h2>
+    <svg class="graf" viewBox="0 0 1740 720" role="img" aria-label="Vos le pedís al orquestador, el orquestador reparte encargos a tres subagentes y cada uno le responde">
+<defs>
+        <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e1eff"/></marker>
+        <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff2a6d"/></marker>
+      </defs>
+<rect x="0" y="90" width="300" height="130" fill="#e8e0cc" class="c"/><text x="150" y="134" font-size="22" class="p az" text-anchor="middle">VOS</text><text x="150" y="184" font-size="38" class="t" text-anchor="middle">Pedís una vez</text>
+<rect x="610" y="38" width="536" height="200" fill="#0d0d0d"/><rect x="600" y="28" width="536" height="200" fill="#c6f526" class="c"/>
+<text x="868" y="72" font-size="24" class="p az" text-anchor="middle">AGENTE PRINCIPAL</text>
+<text x="868" y="140" font-size="82" class="t" text-anchor="middle">Orquesta</text>
+<text x="868" y="194" font-size="32" class="l" text-anchor="middle">Reparte, espera, junta y revisa</text>
+<path d="M304 130H592" class="ida" marker-end="url(#fa)"/><path d="M596 186H308" class="vuelta" marker-end="url(#fr)"/>
+<text x="448" y="112" font-size="22" class="p az" text-anchor="middle">EL PEDIDO</text>
+<text x="448" y="224" font-size="22" class="p ro" text-anchor="middle">EL RESULTADO</text>
+<path d="M660 242V330H200V462" class="ida" marker-end="url(#fa)"/><path d="M260 466V384H730V246" class="vuelta" marker-end="url(#fr)"/>
+<rect x="8" y="476" width="460" height="232" fill="#0d0d0d"/><rect x="2" y="470" width="456" height="230" fill="#e8e0cc" class="c"/>
+<text x="230" y="512" font-size="22" class="p az" text-anchor="middle">SUBAGENTE 1</text>
+<text x="230" y="572" font-size="64" class="t" text-anchor="middle">Busca</text>
+<text x="230" y="622" font-size="31" class="l" text-anchor="middle">Lee mucho y vuelve</text>
+<text x="230" y="662" font-size="31" class="l" text-anchor="middle">con lo que sirve.</text>
+<path d="M838 242V462" class="ida" marker-end="url(#fa)"/><path d="M898 466V246" class="vuelta" marker-end="url(#fr)"/>
+<rect x="646" y="476" width="460" height="232" fill="#0d0d0d"/><rect x="640" y="470" width="456" height="230" fill="#e8e0cc" class="c"/>
+<text x="868" y="512" font-size="22" class="p az" text-anchor="middle">SUBAGENTE 2</text>
+<text x="868" y="572" font-size="64" class="t" text-anchor="middle">Revisa</text>
+<text x="868" y="622" font-size="31" class="l" text-anchor="middle">Mira con otros ojos</text>
+<text x="868" y="662" font-size="31" class="l" text-anchor="middle">y marca los errores.</text>
+<path d="M1076 242V330H1536V462" class="ida" marker-end="url(#fa)"/><path d="M1476 466V384H1006V246" class="vuelta" marker-end="url(#fr)"/>
+<rect x="1284" y="476" width="460" height="232" fill="#0d0d0d"/><rect x="1278" y="470" width="456" height="230" fill="#e8e0cc" class="c"/>
+<text x="1506" y="512" font-size="22" class="p az" text-anchor="middle">SUBAGENTE 3</text>
+<text x="1506" y="572" font-size="64" class="t" text-anchor="middle">Arma</text>
+<text x="1506" y="622" font-size="31" class="l" text-anchor="middle">Hace una parte concreta</text>
+<text x="1506" y="662" font-size="31" class="l" text-anchor="middle">y la entrega.</text>
+<text x="448" y="314" font-size="22" class="p az" text-anchor="middle">ENCARGO</text>
+<text x="448" y="416" font-size="22" class="p ro" text-anchor="middle">RESPUESTA</text>
+<text x="1290" y="314" font-size="22" class="p az" text-anchor="middle">ENCARGO</text>
+<text x="1290" y="416" font-size="22" class="p ro" text-anchor="middle">RESPUESTA</text>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M304 130H592" dur="6s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M596 186H308" dur="6s" begin="4.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="4.2s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M660 242V330H200V462" dur="6s" begin="1.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M260 466V384H730V246" dur="6s" begin="2.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M838 242V462" dur="6s" begin="1.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M898 466V246" dur="6s" begin="3.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M1076 242V330H1536V462" dur="6s" begin="1.4s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M1476 466V384H1006V246" dur="6s" begin="3.1999999999999997s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="3.1999999999999997s" repeatCount="indefinite"/></circle>
+    </svg>
+    <div class="pie"><div class="meta">Vos hablás con uno solo: ese reparte y después te responde</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>

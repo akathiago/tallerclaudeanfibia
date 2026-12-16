@@ -1,0 +1,231 @@
+<!doctype html>
+<!--
+  ANFIBIA · SLIDE CON GRÁFICO · 1920 × 1080
+  Para editar: cambiá solo el texto que está entre etiquetas.
+  No toques el bloque <style> ni los números de los <svg>.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA · La API es el mozo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 16px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 34px; max-width: 1500px; }
+  .pie { margin-top: 26px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+
+
+  .titulo { margin-bottom: 20px; }
+  .graf { flex: 1; min-height: 0; width: 100%; display: block; }
+  .graf text { fill: var(--black); }
+  .t { font-family: var(--fuente-titulo); font-weight: 900; text-transform: uppercase; letter-spacing: -0.02em; }
+  .p { font-family: var(--fuente-pixel); }
+  .m { font-family: var(--fuente-mono); }
+  .l { font-family: var(--fuente-lectura); }
+  .graf .inv { fill: var(--cream); } .graf .li { fill: var(--lime); } .graf .az { fill: var(--electric); } .graf .ro { fill: var(--pink); }
+  .c { stroke: var(--black); stroke-width: 4; }
+  .ida { stroke: var(--electric); stroke-width: 6; fill: none; }
+  .vuelta { stroke: var(--pink); stroke-width: 6; fill: none; stroke-dasharray: 14 10; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">161 / 178</div></div>
+  <div class="cuerpo">
+    <p class="kicker">API</p><h2 class="titulo">La API es el mozo</h2>
+    <svg class="graf" viewBox="0 0 1740 720" role="img" aria-label="Tu app es la mesa, la API es el mozo y el servicio es la cocina">
+<defs>
+        <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e1eff"/></marker>
+        <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff2a6d"/></marker>
+      </defs>
+<g>
+        <circle cx="230" cy="112" r="44" fill="#f0e9d8" class="c"/><path d="M186 106a44 44 0 0 1 88 0q-44-26-88 0z" fill="#0d0d0d"/>
+        <circle cx="216" cy="118" r="5"/><circle cx="246" cy="118" r="5"/><path d="M216 134q15 12 30 0" fill="none" stroke="#0d0d0d" stroke-width="4"/>
+        <path d="M160 268v-58q0-50 50-50h40q50 0 50 50v58z" fill="#1e1eff" class="c"/>
+        <rect x="70" y="262" width="320" height="26" fill="#c6f526" class="c"/><rect x="216" y="288" width="28" height="92" fill="#0d0d0d"/><rect x="150" y="374" width="160" height="14" fill="#0d0d0d"/>
+        <rect x="96" y="200" width="62" height="62" fill="#fff" class="c"/><path d="M108 218h38M108 232h38M108 246h24" stroke="#0d0d0d" stroke-width="4"/>
+      </g>
+<g>
+        <circle cx="870" cy="92" r="44" fill="#f0e9d8" class="c"/><path d="M826 88a44 44 0 0 1 88 0q-20-22-88 0z" fill="#0d0d0d"/>
+        <circle cx="856" cy="100" r="5"/><circle cx="886" cy="100" r="5"/><path d="M852 116q19 13 38 0" fill="none" stroke="#0d0d0d" stroke-width="4"/>
+        <path d="M806 300v-110q0-50 50-50h28q50 0 50 50v110z" fill="#0d0d0d" class="c"/><path d="M846 141h48l-24 66z" fill="#fff" class="c"/>
+        <path d="M870 150l-20-11v22zM870 150l20-11v22z" fill="#ff2a6d" stroke="#0d0d0d" stroke-width="3"/>
+        <path d="M826 250h88v66h-88z" fill="#fff" class="c"/><rect x="832" y="316" width="30" height="64" fill="#0d0d0d"/><rect x="878" y="316" width="30" height="64" fill="#0d0d0d"/>
+        <path d="M926 190l52 10l5-68" fill="none" stroke="#0d0d0d" stroke-width="24" stroke-linejoin="round"/>
+        <rect x="920" y="116" width="126" height="13" fill="#c6f526" class="c"/><path d="M936 116a47 47 0 0 1 94 0z" fill="#fff" class="c"/><circle cx="983" cy="64" r="7" fill="#ff2a6d" class="c"/>
+      </g>
+<g>
+        <rect x="1330" y="40" width="360" height="340" fill="#ff2a6d" class="c"/><rect x="1362" y="78" width="296" height="186" fill="#0d0d0d"/>
+        <path d="M1468 152v-28q-34-6-26-34q10-26 38-16q8-20 30-20t30 20q28-10 38 16q8 28-26 34v28z" fill="#fff" class="c"/>
+        <path d="M1468 152h84v24a42 42 0 0 1-84 0z" fill="#f0e9d8" class="c"/><circle cx="1496" cy="172" r="5"/><circle cx="1524" cy="172" r="5"/><path d="M1498 190q12 9 24 0" fill="none" stroke="#0d0d0d" stroke-width="4"/>
+        <path d="M1440 264v-14q0-32 34-32h72q34 0 34 32v14z" fill="#fff" class="c"/>
+        <rect x="1346" y="260" width="328" height="24" fill="#c6f526" class="c"/>
+        <path d="M1384 260v-34h44v34z" fill="#1e1eff" class="c"/><path d="M1592 260v-34h44v34z" fill="#1e1eff" class="c"/>
+      </g>
+<text x="1510" y="346" font-size="40" class="t" text-anchor="middle">Cocina</text>
+<path d="M420 170H780" class="ida" marker-end="url(#fa)"/>
+<path d="M780 300H420" class="vuelta" marker-end="url(#fr)"/>
+<path d="M1070 170H1306" class="ida" marker-end="url(#fa)"/>
+<path d="M1306 300H1070" class="vuelta" marker-end="url(#fr)"/>
+<text x="600" y="148" font-size="24" class="p az" text-anchor="middle">1 · PIDE</text>
+<text x="1188" y="148" font-size="24" class="p az" text-anchor="middle">2 · LLEVA</text>
+<text x="1188" y="342" font-size="24" class="p ro" text-anchor="middle">3 · RESPONDE</text>
+<text x="600" y="342" font-size="24" class="p ro" text-anchor="middle">4 · TRAE</text>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M420 170H780" dur="6s" begin="0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#1e1eff" class="c" opacity="0"><animateMotion path="M1070 170H1306" dur="6s" begin="1.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M1306 300H1070" dur="6s" begin="3s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="3s" repeatCount="indefinite"/></circle>
+<circle r="11" fill="#ff2a6d" class="c" opacity="0"><animateMotion path="M780 300H420" dur="6s" begin="4.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.3;1" calcMode="linear"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.29;0.3;1" dur="6s" begin="4.2s" repeatCount="indefinite"/></circle>
+<rect x="8" y="420" width="460" height="288" fill="#0d0d0d"/><rect x="2" y="412" width="456" height="286" fill="#e8e0cc" class="c"/>
+<text x="32" y="456" font-size="22" class="p az" text-anchor="start">LA MESA</text>
+<text x="32" y="520" font-size="64" class="t" text-anchor="start">Tu app</text>
+<text x="32" y="570" font-size="31" class="l" text-anchor="start">Quiere mostrar el clima.</text>
+<text x="32" y="614" font-size="31" class="l" text-anchor="start">Pregunta: «¿Qué temperatura</text>
+<text x="32" y="658" font-size="31" class="l" text-anchor="start">hace en Rosario?»</text>
+<rect x="648" y="420" width="460" height="288" fill="#0d0d0d"/><rect x="642" y="412" width="456" height="286" fill="#c6f526" class="c"/>
+<text x="672" y="456" font-size="22" class="p az" text-anchor="start">EL MOZO</text>
+<text x="672" y="520" font-size="64" class="t" text-anchor="start">La API</text>
+<text x="672" y="570" font-size="31" class="l" text-anchor="start">Toma el pedido, lo lleva</text>
+<text x="672" y="614" font-size="31" class="l" text-anchor="start">y vuelve con la respuesta:</text>
+<text x="672" y="658" font-size="31" class="l" text-anchor="start">«24 grados».</text>
+<rect x="1288" y="420" width="460" height="288" fill="#0d0d0d"/><rect x="1282" y="412" width="456" height="286" fill="#e8e0cc" class="c"/>
+<text x="1312" y="456" font-size="22" class="p az" text-anchor="start">LA COCINA</text>
+<text x="1312" y="520" font-size="64" class="t" text-anchor="start">El servicio</text>
+<text x="1312" y="570" font-size="31" class="l" text-anchor="start">El meteorológico tiene</text>
+<text x="1312" y="614" font-size="31" class="l" text-anchor="start">los datos. Tu app nunca</text>
+<text x="1312" y="658" font-size="31" class="l" text-anchor="start">entra a la cocina.</text>
+    </svg>
+    <div class="pie"><div class="meta">La carta es la documentación: dice qué podés pedir y cómo</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>

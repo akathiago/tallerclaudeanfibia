@@ -1,0 +1,189 @@
+<!doctype html>
+<!--
+  ANFIBIA · SLIDE CON GRÁFICO · 1920 × 1080
+  Para editar: cambiá solo el texto que está entre etiquetas.
+  No toques el bloque <style> ni los números de los <svg>.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ANFIBIA · ¿Me presento a esta beca?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&family=VT323&display=swap">
+<style>
+  /* ——— TOKENS · copia exacta de tokens/tokens.css. No editar. ——— */
+  :root {
+    --cream: #f0e9d8;
+    --paper: #e8e0cc;
+    --lime: #c6f526;
+    --electric: #1e1eff;
+    --pink: #ff2a6d;
+    --black: #0d0d0d;
+    --gray: #6b6b5a;
+    --cream-mute: #bbb5a7;
+
+    --fuente-titulo: 'Darker Grotesque', 'Arial Narrow', Impact, sans-serif;
+    --fuente-pixel: 'Silkscreen', 'Courier New', monospace;
+    --fuente-mono: 'Space Mono', 'Courier New', monospace;
+    --fuente-terminal: 'VT323', 'Courier New', monospace;
+    --fuente-lectura: 'Newsreader', Georgia, serif;
+
+    /* Acento de esta pieza: var(--lime) var(--electric) var(--pink) */
+    --acento: var(--lime);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2a2a28;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 40px 0;
+    gap: 24px;
+  }
+
+  .lienzo {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    overflow: hidden;
+    background: var(--cream);
+    color: var(--black);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Barra superior lime, igual que el header del sitio */
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 60px;
+    background: var(--lime);
+    border-bottom: 2px solid var(--black);
+    flex-shrink: 0;
+  }
+  .barra .logo { font-family: var(--fuente-pixel); font-size: 26px; }
+  .barra .num { font-family: var(--fuente-terminal); font-size: 30px; text-transform: uppercase; }
+
+  .cuerpo { flex: 1; padding: 70px 90px 80px; display: flex; flex-direction: column; }
+
+  .kicker {
+    font-family: var(--fuente-pixel);
+    font-size: 22px;
+    color: var(--electric);
+    margin-bottom: 26px;
+  }
+
+  .titulo {
+    font-family: var(--fuente-titulo);
+    font-weight: 900;
+    font-size: 108px;
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    max-width: 1400px;
+    text-wrap: balance;
+    margin-bottom: 54px;
+  }
+
+  .columnas { display: grid; grid-template-columns: 1fr 620px; gap: 80px; align-items: start; flex: 1; }
+
+  .texto {
+    font-family: var(--fuente-lectura);
+    font-size: 33px;
+    line-height: 1.62;
+    max-width: 62ch;
+  }
+  .texto p + p { margin-top: 26px; }
+  .texto strong { background: var(--acento); padding: 0 6px; font-weight: 600; }
+
+  /* Caja de ejemplo con sombra dura de color */
+  .ejemplo {
+    background: var(--paper);
+    border: 3px solid var(--black);
+    box-shadow: 16px 16px 0 var(--acento);
+    padding: 38px 40px;
+  }
+  .ejemplo span { display: block; font-family: var(--fuente-pixel); font-size: 20px; margin-bottom: 20px; }
+  .ejemplo p { font-family: var(--fuente-mono); font-size: 24px; line-height: 1.65; }
+
+  /* Lista alternativa: si en vez de la caja querés bullets, usá <ul class="lista"> */
+  .lista { list-style: none; display: grid; gap: 16px; }
+  .lista li {
+    font-family: var(--fuente-mono); font-size: 24px; line-height: 1.5;
+    border: 2px solid var(--black); background: var(--paper); padding: 18px 22px;
+  }
+
+  .pie { display: flex; justify-content: space-between; align-items: center; margin-top: 46px; }
+  .pie .meta { font-family: var(--fuente-terminal); font-size: 28px; text-transform: uppercase; color: var(--gray); }
+  .firma { display: flex; gap: 10px; }
+  .firma i { width: 18px; height: 18px; border: 2px solid var(--black); display: block; }
+  .firma i:nth-child(1) { background: var(--lime); }
+  .firma i:nth-child(2) { background: var(--pink); }
+  .firma i:nth-child(3) { background: var(--electric); }
+
+  .ayuda {
+    width: 100%;
+    background: var(--black); color: var(--lime);
+    font-family: var(--fuente-terminal); font-size: 18px;
+    padding: 10px 20px; text-align: center; z-index: 99;
+  }
+  @media print {
+    @page { size: 1920px 1080px; margin: 0; }
+    body { background: none; padding: 0; display: block; }
+    .ayuda { display: none; }
+  }
+
+  .cuerpo { padding: 48px 90px 40px; }
+  .titulo { font-size: 88px; margin-bottom: 16px; max-width: none; }
+  .bajada { font-family: var(--fuente-lectura); font-size: 30px; line-height: 1.4; margin-bottom: 34px; max-width: 1500px; }
+  .pie { margin-top: 26px; }
+  .chip { font-family: var(--fuente-pixel); font-size: 16px; letter-spacing: .04em; }
+
+
+  .titulo { margin-bottom: 30px; }
+  .ej { flex: 1; display: flex; flex-direction: column; }
+  .caja { border: 4px solid var(--black); padding: 18px 28px; }
+  .caja p { font-family: var(--fuente-lectura); font-size: 31px; line-height: 1.3; margin-top: 6px; }
+  .pedido { background: var(--black); color: var(--paper); } .pedido .chip { color: var(--lime); }
+  .final { background: var(--lime); box-shadow: 8px 8px 0 var(--black); margin-right: 8px; }
+  .chip { font-size: 20px; }
+  .flechas { display: block; width: 100%; height: 50px; flex-shrink: 0; }
+  .ida { stroke: var(--electric); stroke-width: 6; fill: none; } .vuelta { stroke: var(--pink); stroke-width: 6; fill: none; stroke-dasharray: 14 10; }
+  .ramas { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+  .sub { border: 4px solid var(--black); background: var(--paper); display: flex; flex-direction: column; }
+  .sub h3 { font-family: var(--fuente-titulo); font-weight: 900; font-size: 46px; line-height: 1; text-transform: uppercase; letter-spacing: -0.02em; padding: 14px 26px 16px; border-bottom: 4px solid var(--black); }
+  .sub div { flex: 1; padding: 14px 26px; display: flex; flex-direction: column; justify-content: center; }
+  .sub div + div { background: var(--cream); border-top: 3px dashed var(--pink); }
+  .sub .en { color: var(--electric); } .sub .re { color: var(--pink); }
+  .sub p { font-family: var(--fuente-lectura); font-size: 29px; line-height: 1.28; margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="lienzo">
+  <div class="barra"><div class="logo">ANFIBIA</div><div class="num">157 / 178</div></div>
+  <div class="cuerpo">
+    <p class="kicker">SUBAGENTES · OTRO CASO</p><h2 class="titulo">¿Me presento a esta beca?</h2>
+    <div class="ej">
+      <div class="caja pedido"><span class="chip">TU PEDIDO</span><p>«¿Me conviene presentarme? Las bases y mis papeles están en esta carpeta. Usá tres subagentes.»</p></div>
+      <svg class="flechas" viewBox="0 0 1740 54" aria-hidden="true"><defs>
+        <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1e1eff"/></marker>
+        <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff2a6d"/></marker>
+      </defs><path d="M279 2V48" class="ida" marker-end="url(#fa)"/><path d="M870 2V48" class="ida" marker-end="url(#fa)"/><path d="M1461 2V48" class="ida" marker-end="url(#fa)"/></svg>
+      <div class="ramas">
+        <div class="sub"><h3>Las bases</h3><div><span class="chip en">ENCARGO</span><p>Leé las 30 páginas y sacá requisitos, fechas y documentos.</p></div><div><span class="chip re">RESPONDE</span><p>«Cierra el 30. Piden dos cartas.»</p></div></div>
+        <div class="sub"><h3>Quiénes ganaron</h3><div><span class="chip en">ENCARGO</span><p>Buscá los proyectos elegidos en los últimos años.</p></div><div><span class="chip re">RESPONDE</span><p>«Casi todos eran trabajos en equipo.»</p></div></div>
+        <div class="sub"><h3>Tus papeles</h3><div><span class="chip en">ENCARGO</span><p>Revisá la carpeta y anotá qué hay y qué está viejo.</p></div><div><span class="chip re">RESPONDE</span><p>«El CV es de 2023. Falta el título.»</p></div></div>
+      </div>
+      <svg class="flechas" viewBox="0 0 1740 54" aria-hidden="true"><path d="M279 2V48" class="vuelta" marker-end="url(#fr)"/><path d="M870 2V48" class="vuelta" marker-end="url(#fr)"/><path d="M1461 2V48" class="vuelta" marker-end="url(#fr)"/></svg>
+      <div class="caja final"><span class="chip">EL QUE ORQUESTA</span><p>Cruza las tres respuestas: te faltan dos cartas, el título y un CV al día, y conviene sumar a alguien.</p></div>
+    </div>
+    <div class="pie"><div class="meta">Tres preguntas distintas, y una sola respuesta que las cruza</div><div class="firma"><i></i><i></i><i></i></div></div>
+  </div>
+</div>
+<div class="ayuda">ESTA BARRA NO SALE EN LA IMAGEN</div>
+</body>
+</html>
