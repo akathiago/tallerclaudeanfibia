@@ -1739,3 +1739,39 @@ footer {
 /* Prompt para copiar dentro de una nota lima (Referencias). */
 .nota-por-que .prompt { margin: var(--esp-3) 0; max-width: 760px; border: var(--borde) solid var(--black); }
 .nota-por-que .prompt pre { color: var(--cream); }
+
+/* Videos hechos para el taller (Biblioteca) */
+.lista-videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--esp-4);
+  margin: var(--esp-4) 0;
+}
+.video-propio {
+  border: var(--borde) solid var(--black);
+  background: var(--paper);
+  padding: var(--esp-3);
+  font-family: var(--fuente-mono);
+  font-size: var(--cuerpo-md);
+  line-height: var(--interlineado-cuerpo);
+}
+.video-propio video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--black);
+  border: var(--borde-grueso) solid var(--black);
+}
+.video-propio h3 {
+  margin: var(--esp-2) 0 0;
+  font-family: var(--fuente-titulo);
+  font-weight: var(--peso-titulo);
+  font-size: var(--titulo-md);
+  line-height: 1;
+  text-transform: uppercase;
+}
+.video-propio p { margin: var(--esp-1) 0 0; }
+.video-propio .video-dato {
+  font-size: var(--cuerpo-sm);
+  color: var(--gray);
+}
